@@ -2,14 +2,12 @@ As of Slab 2.0, notifications are based on the tags on a given ticket. This allo
 
 Currently, the different types of notifications are:
 
-- New Tickets
- - Receive a notification when a new ticket with a specified tag is created.
-
-- SLA Breach Alerts
- - Receive a notification when a ticket with a given tag is coming up on an SLA breach. 
-
-- Ticket Updates
- - Receive a notification when a ticket with a given tag is updated. 
+- **New Tickets**
+    - Receive a notification when a new ticket with a specified tag is created.
+- **SLA Breach Alerts**
+    - Receive a notification when a ticket with a given tag is coming up on an SLA breach. 
+- **Ticket Updates**
+    - Receive a notification when a ticket with a given tag is updated. 
 
 ## Creating a New Rule
 To create a new notification rule:
